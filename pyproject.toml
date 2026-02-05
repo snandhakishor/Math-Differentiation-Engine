@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mydiff"
+version = "0.0.0"
+description = "A symbolic differentiation engine"
+authors = [
+  { name="Nandhakishor S" }
+]
+readme = "README.md"
+requires-python = ">=3.8"

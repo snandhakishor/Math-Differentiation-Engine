@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+mydiff/__init__.py
+mydiff/astnodes.py
+mydiff/differentiation.py
+mydiff/differentiator.py
+mydiff/formatter.py
+mydiff/parser.py
+mydiff/simplifier.py
+mydiff/tokenizer.py
+mydiff.egg-info/PKG-INFO
+mydiff.egg-info/SOURCES.txt
+mydiff.egg-info/dependency_links.txt
+mydiff.egg-info/top_level.txt
